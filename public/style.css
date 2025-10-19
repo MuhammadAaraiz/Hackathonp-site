@@ -1,0 +1,309 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.nav_container {
+    color: whitesmoke;
+    background-color: #171612;
+}
+
+.logo {
+    background-color: rgb(229, 236, 243);
+    border-radius: 10px;
+    padding: 0px 5px;
+}
+
+.nav_bar_div {
+    color: black;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: auto;
+}
+
+.nav_links {
+    color: whitesmoke;
+}
+
+.nav_links:hover {
+    border-bottom: 2px solid whitesmoke;
+}
+
+.nav_items {
+    list-style-type: disc;
+}
+
+.dsad {
+    color: orange;
+    background-color: black;
+}
+
+.nav_off_div {
+    background-color: #171612;
+    color: white;
+    text-decoration: none;
+}
+
+.nav_off_div a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 20px;
+    margin: auto;
+}
+
+.nav_off_div a:hover {
+    color: chartreuse;
+}
+
+.nav__off {
+    border-bottom: 2px solid black;
+    color: whitesmoke;
+    background-color: aliceblue;
+}
+
+.text_div {
+    background-color: aliceblue;
+    text-align: center;
+    padding: 30px 0px 10px 10px;
+}
+
+.hero_section {
+    margin: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.hero_section {
+    height: 90vh;
+    background-image: url("./images/buyers-couple-shopping-using-cellphone-260nw-2116844222-Picsart-AiImageEnhancer.webp");
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
+/* Cards_section */
+.card_container {
+    background-color: rgb(229, 236, 243);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.card_body {
+    margin-top: 30px;
+}
+
+.card_div {
+    padding-top: 100px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 90%;
+}
+
+.img_div {
+    transition: transform 0.6s ease;
+    border-radius: 10px;
+    border: 10px 10px 10px 10px solid yellow;
+}
+
+.img_div:hover {
+    cursor: pointer;
+    transform: translateY(-10px);
+}
+
+.card_text {
+    text-align: left;
+}
+
+.card_btn {
+    background-color: #16151a;
+    margin-top: 10px;
+    color: whitesmoke;
+    width: 100px;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+}
+
+.img_div:hover .card_body {
+    color: rgb(0, 0, 0, 0.5);
+}
+
+.trending_div {
+    margin-top: 60px;
+}
+
+.card_divs {
+    margin: auto;
+    width: 100%;
+    height: 80%;
+}
+
+.testimonials_div {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #f3ead8;
+
+}
+
+.like_div {
+    cursor: pointer;
+    margin-top: 60px;
+}
+
+.like_card .card-title {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.like_card .card-text {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.like_card:hover .card-text {
+    color: red;
+    cursor: pointer;
+}
+
+.like_links {
+    color: black;
+}
+
+.like_links:hover {
+    color: red;
+}
+
+
+.footer_container {
+    width: 100%;
+    height: 300px;
+    background-color: #171612;
+}
+
+
+
+
+/* Footer */
+
+.footer {
+    background-color: #171612;
+    color: #f2f2f2;
+    padding: 60px 20px 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+}
+
+.footer h3 {
+    color: whitesmoke;
+    margin-bottom: 15px;
+}
+
+.dasdsad {
+    text-decoration: none;
+}
+
+.dasdsad:hover {
+    text-decoration-line: underline;
+}
+
+.footer-about p {
+    line-height: 1.6;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-links ul li {
+    text-align: left;
+    margin: 20px, 30px, 30px, 30px;
+}
+
+.footer-links ul li a {
+    color: #f2f2f2;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li:hover a {
+    text-decoration-line: underline;
+
+    /* color: black; */
+}
+
+.footer-links ul li a:hover {
+    color: #e0b97b;
+}
+
+.footer-contact p {
+    margin: 8px 0;
+}
+
+.footer-social .social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: #f2f2f2;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #e0b97b;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+.footer_btn {
+    font-weight: 500;
+    border: none;
+    color: whitesmoke;
+    width: 130px;
+    background-color: #ff2020;
+}
+
+
+
+@media screen and (min-width: 768px) {
+    .pay_div {
+        border-right: 1px solid black;
+    }
+
+    .footer_inp {
+        width: 450px;
+        margin-right: 10px;
+    }
+}
